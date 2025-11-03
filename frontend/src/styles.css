@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Desktop-only: set min width */
+body { min-width: 1024px; }
+
+
