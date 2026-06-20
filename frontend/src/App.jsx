@@ -43,7 +43,7 @@ export default function App() {
         </Routes>
       </main>
       <footer className="border-t border-gray-200 dark:border-neutral-800 py-4 text-center text-sm">
-        Built with ❤️ — <a className="underline" href="mailto:gaganch17210@gmail.com.com">Contact</a>
+        Built with ❤️ — <a className="underline" href="mailto:shreeraj6868@gmail.com.com">Contact</a>
       </footer>
     </div>
   );
